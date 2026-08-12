@@ -1,36 +1,227 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="الأستاذ محمد هاني العطار - محامي معتمد ومستشار قانوني بأبو كبير الشرقية">
-    <title>الأستاذ محمد هاني العطار - محامي معتمد | أبو كبير</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأستاذ محمد هاني العطار - محامي معتمد</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
     <style>
-        :root {
-            --gold: #D4AF37;
-            --black: #0A0A0A;
-            --dark-gray: #1A1A1A;
-            --gray: #2A2A2A;
-            --white: #FFFFFF;
+        /* ===== إعادة تعيين القيم الافتراضية ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Cairo', sans-serif; background: var(--black); color: var(--white); text-align: center; }
-        header { background: var(--dark-gray); padding: 20px; border-bottom: 3px solid var(--gold); }
-        .logo i { font-size: 45px; color: var(--gold); animation: float 3s ease-in-out infinite; }
-        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
-        .hero { padding: 100px 20px; }
-        .hero h2 { font-size: 40px; color: var(--gold); margin-bottom: 15px; }
-        .btn { display: inline-block; background: var(--gold); color: var(--black); padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 18px; margin-top: 20px; }
-        section { padding: 80px 20px; }
-        .service-card { background: var(--gray); padding: 40px 30px; border-radius: 15px; border: 2px solid var(--gold); margin: 15px; }
-        .service-card i { color: var(--gold); font-size: 50px; margin-bottom: 15px; }
-        footer { background: var(--black); padding: 30px; border-top: 3px solid var(--gold); }
+
+        /* ===== تنسيق عام للصفحة ===== */
+        body {
+            background: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Cairo', sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* ===== أيقونة العدالة ===== */
+        .logo {
+            font-size: 80px;
+            color: #D4AF37;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+        }
+
+        /* ===== الخط الفاصل الذهبي ===== */
+        .line {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            width: 100%;
+            margin: 25px 0;
+        }
+
+        /* ===== العناوين ===== */
+        h1 {
+            color: #D4AF37;
+            font-size: 34px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        h3 {
+            color: #bbbbbb;
+            font-size: 18px;
+            font-weight: 400;
+            margin-bottom: 35px;
+        }
+
+        /* ===== البطاقة التعريفية ===== */
+        .card {
+            background: #1A1A1A;
+            padding: 40px 30px;
+            border-radius: 15px;
+            border: 2px solid #D4AF37;
+            margin: 20px 0;
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.4);
+        }
+
+        .card p {
+            margin: 15px 0;
+            font-size: 17px;
+            color: #e0e0e0;
+        }
+
+        .card p b {
+            color: #D4AF37;
+            font-size: 18px;
+        }
+
+        /* ===== حاوية الأزرار ===== */
+        .btn-container {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* ===== الأزرار ===== */
+        .btn {
+            display: inline-block;
+            background: #D4AF37;
+            color: #000000;
+            padding: 15px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 17px;
+            border: 2px solid #D4AF37;
+            transition: all 0.3s ease;
+            min-width: 150px;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: #D4AF37;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+            transform: scale(1.05);
+        }
+
+        /* زر ثانوي (بحدود فقط) */
+        .btn-outline {
+            background: transparent;
+            color: #D4AF37;
+        }
+
+        .btn-outline:hover {
+            background: #D4AF37;
+            color: #000000;
+        }
+
+        /* ===== التذييل ===== */
+        .footer {
+            margin-top: 45px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #222;
+            padding-top: 25px;
+        }
+
+        .footer span {
+            color: #D4AF37;
+        }
+
+        /* ===== جعل التصميم متجاوباً مع الهواتف ===== */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 26px;
+            }
+
+            .logo {
+                font-size: 60px;
+            }
+
+            .card {
+                padding: 25px 15px;
+            }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 15px;
+                min-width: 120px;
+                width: 100%;
+            }
+
+            .btn-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer {
+                font-size: 12px;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="logo">
-            <i class="fa-solid fa-scale-balanced"></
+    <div class="container">
+
+        <!-- أيقونة ميزان العدالة -->
+        <div class="logo">⚖️</div>
+
+        <!-- الاسم واللقب -->
+        <h1>الأستاذ محمد هاني العطار</h1>
+        <h3>محامي معتمد - خبير في القضايا التجارية والمدنية</h3>
+
+        <!-- الخط الفاصل -->
+        <div class="line"></div>
+
+        <!-- البطاقة التعريفية -->
+        <div class="card">
+            <p>
+                <b>📍 التخصص:</b> القانون التجاري، الشركات، التحكيم، والقضايا المدنية
+            </p>
+            <p>
+                <b>🏛️ الخبرة:</b> أكثر من 15 عاماً في المحاماة والاستشارات القانونية
+            </p>
+            <p>
+                <b>📜 العضوية:</b> نقابة المحامين المصرية، الاتحاد الدولي للمحامين
+            </p>
+            <p>
+                <b>📞 للاستشارات:</b>
+                <span style="color: #D4AF37; direction: ltr; display: inline-block;">+20 100 123 4567</span>
+            </p>
+        </div>
+
+        <!-- مجموعة الأزرار -->
+        <div class="btn-container">
+            <a href="#" class="btn">📧 راسلنا الآن</a>
+            <a href="#" class="btn btn-outline">📱 واتساب</a>
+            <a href="#" class="btn btn-outline">📍 حجز موعد</a>
+        </div>
+
+        <!-- التذييل -->
+        <div class="footer">
+            جميع الحقوق محفوظة &copy; 2026 <span>محمد هاني العطار</span> | تصميم احترافي
+        </div>
+
+    </div>
+
+</body>
+</html>
