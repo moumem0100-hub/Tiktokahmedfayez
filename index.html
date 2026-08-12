@@ -5,18 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>الأستاذ محمد هاني العطار - محامي معتمد</title>
     
-    <!-- خط Cairo المناسب للغة العربية -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
     
     <style>
-        /* ===== إعادة تعيين القيم الافتراضية ===== */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        /* ===== تنسيق عام للصفحة ===== */
         body {
             background: #0a0a0a;
             color: #ffffff;
@@ -36,7 +33,6 @@
             width: 100%;
         }
 
-        /* ===== أيقونة العدالة ===== */
         .logo {
             font-size: 80px;
             color: #D4AF37;
@@ -44,7 +40,6 @@
             text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
         }
 
-        /* ===== الخط الفاصل الذهبي ===== */
         .line {
             height: 3px;
             background: linear-gradient(90deg, transparent, #D4AF37, transparent);
@@ -52,7 +47,6 @@
             margin: 25px 0;
         }
 
-        /* ===== العناوين ===== */
         h1 {
             color: #D4AF37;
             font-size: 34px;
@@ -67,7 +61,6 @@
             margin-bottom: 35px;
         }
 
-        /* ===== البطاقة التعريفية ===== */
         .card {
             background: #1A1A1A;
             padding: 40px 30px;
@@ -94,7 +87,6 @@
             font-size: 18px;
         }
 
-        /* ===== حاوية الأزرار ===== */
         .btn-container {
             margin-top: 30px;
             display: flex;
@@ -103,7 +95,6 @@
             gap: 15px;
         }
 
-        /* ===== الأزرار ===== */
         .btn {
             display: inline-block;
             background: #D4AF37;
@@ -116,6 +107,7 @@
             border: 2px solid #D4AF37;
             transition: all 0.3s ease;
             min-width: 150px;
+            cursor: pointer;
         }
 
         .btn:hover {
@@ -125,7 +117,6 @@
             transform: scale(1.05);
         }
 
-        /* زر ثانوي (بحدود فقط) */
         .btn-outline {
             background: transparent;
             color: #D4AF37;
@@ -136,7 +127,6 @@
             color: #000000;
         }
 
-        /* ===== التذييل ===== */
         .footer {
             margin-top: 45px;
             color: #666;
@@ -149,7 +139,6 @@
             color: #D4AF37;
         }
 
-        /* ===== جعل التصميم متجاوباً مع الهواتف ===== */
         @media (max-width: 600px) {
             h1 {
                 font-size: 26px;
@@ -185,17 +174,13 @@
 
     <div class="container">
 
-        <!-- أيقونة ميزان العدالة -->
         <div class="logo">⚖️</div>
 
-        <!-- الاسم واللقب -->
         <h1>الأستاذ محمد هاني العطار</h1>
         <h3>محامي معتمد - خبير في القضايا التجارية والمدنية</h3>
 
-        <!-- الخط الفاصل -->
         <div class="line"></div>
 
-        <!-- البطاقة التعريفية -->
         <div class="card">
             <p>
                 <b>📍 التخصص:</b> القانون التجاري، الشركات، التحكيم، والقضايا المدنية
@@ -208,23 +193,22 @@
             </p>
             <p>
                 <b>📞 للاستشارات:</b>
-                <span style="color: #D4AF37; direction: ltr; display: inline-block;">+20 100 123 4567</span>
+                <span style="color: #D4AF37; direction: ltr; display: inline-block;">+201094113895</span>
             </p>
         </div>
 
-        <!-- ===== مجموعة الأزرار (كلها واتساب) ===== -->
+        <!-- ===== الأزرار بصيغة API القوية ===== -->
         <div class="btn-container">
-            <!-- زر راسلنا الآن → واتساب -->
-            <a href="https://wa.me/201094113895" target="_blank" class="btn">📧 راسلنا الآن</a>
+            <!-- زر راسلنا الآن -->
+            <a href="https://api.whatsapp.com/send?phone=201094113895" target="_blank" class="btn">📧 راسلنا الآن</a>
             
-            <!-- زر واتساب → واتساب -->
-            <a href="https://wa.me/201094113895" target="_blank" class="btn btn-outline">📱 واتساب</a>
+            <!-- زر واتساب -->
+            <a href="https://api.whatsapp.com/send?phone=201094113895" target="_blank" class="btn btn-outline">📱 واتساب</a>
             
-            <!-- زر حجز موعد → واتساب مع رسالة مخصصة -->
-            <a href="https://wa.me/201094113895?text=أريد%20حجز%20موعد%20استشارة" target="_blank" class="btn btn-outline">📍 حجز موعد</a>
+            <!-- زر حجز موعد -->
+            <a href="https://api.whatsapp.com/send?phone=201094113895&text=أريد%20حجز%20موعد%20استشارة" target="_blank" class="btn btn-outline">📍 حجز موعد</a>
         </div>
 
-        <!-- التذييل -->
         <div class="footer">
             جميع الحقوق محفوظة &copy; 2026 <span>محمد هاني العطار</span> | تصميم احترافي
         </div>
