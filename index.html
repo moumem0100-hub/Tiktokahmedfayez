@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>قاموس الهبد 💀</title>
+
+<title>أحمد فايز 💀</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
@@ -25,164 +26,87 @@ body {
 .screen {
   min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
-  padding: 25px;
+  align-items: center;
   text-align: center;
+  padding: 20px;
 }
 
 #intro {
-  background:
-    radial-gradient(circle, #351047 0%, #090909 65%);
+  background: radial-gradient(circle, #351047, #090909 70%);
 }
 
-.intro-box {
-  max-width: 650px;
+.box {
+  max-width: 600px;
   animation: appear 1s ease;
 }
 
 .skull {
-  font-size: 75px;
+  font-size: 80px;
   margin-bottom: 20px;
 }
 
-.intro-box h1 {
-  font-size: clamp(28px, 6vw, 48px);
-  font-weight: 900;
-  line-height: 1.7;
+h1 {
   color: #d58aff;
-  text-shadow: 0 0 25px #9d31d5;
+  font-size: clamp(28px, 7vw, 45px);
+  font-weight: 900;
+  text-shadow: 0 0 20px #9d31d5;
 }
 
-.intro-box p {
-  color: #aaa;
-  margin: 20px 0 30px;
+p {
+  color: #bbb;
+  margin: 20px 0;
+  font-size: 18px;
 }
 
 button {
-  border: none;
-  cursor: pointer;
-  font-family: inherit;
-  font-weight: 900;
-  transition: .3s;
-}
-
-.enter-btn {
   background: linear-gradient(135deg,#a52be2,#6515a1);
   color: white;
   padding: 15px 40px;
+  border: none;
   border-radius: 14px;
-  font-size: 18px;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 900;
+  cursor: pointer;
   box-shadow: 0 0 25px #8c22b5;
 }
 
 button:hover {
-  transform: translateY(-4px);
-  filter: brightness(1.2);
+  transform: scale(1.05);
 }
 
-#home {
+#result {
   display: none;
-  padding: 30px 18px;
+  background: radial-gradient(circle, #351047, #090909 75%);
 }
 
-.container {
-  max-width: 850px;
-  margin: auto;
+.photo {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 20px;
+  border: 2px solid #d58aff;
+  box-shadow: 0 0 30px #8c22b5;
+  margin-top: 25px;
 }
 
-header {
-  text-align: center;
-  padding: 35px 10px;
-}
-
-header h1 {
+.caption {
   color: #d58aff;
-  font-size: 36px;
-}
-
-header p {
-  color: #999;
-  margin-top: 10px;
-}
-
-.search {
-  width: 100%;
-  padding: 16px;
-  border-radius: 12px;
-  background: #171717;
-  color: white;
-  border: 1px solid #333;
-  font-family: inherit;
-  font-size: 16px;
-  outline: none;
-  margin-bottom: 20px;
-}
-
-.categories {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 25px;
-}
-
-.category {
-  background: #1d1d1d;
-  color: white;
-  padding: 10px 18px;
-  border-radius: 10px;
-  border: 1px solid #333;
-}
-
-.category.active {
-  background: #8124ad;
-}
-
-.card {
-  background: #151515;
-  border: 1px solid #292929;
-  padding: 20px;
-  border-radius: 15px;
-  margin-bottom: 15px;
-  transition: .3s;
-}
-
-.card:hover {
-  border-color: #a33bd0;
-  transform: translateY(-3px);
-}
-
-.card p {
-  font-size: 18px;
-  margin-bottom: 15px;
-}
-
-.copy {
-  background: #7924a4;
-  color: white;
-  padding: 9px 20px;
-  border-radius: 9px;
-}
-
-.random {
-  width: 100%;
-  background: linear-gradient(135deg,#a52be2,#6515a1);
-  padding: 16px;
-  color: white;
-  border-radius: 12px;
-  font-size: 17px;
-  margin-bottom: 25px;
-}
-
-footer {
-  text-align: center;
-  color: #666;
-  padding: 30px;
+  font-size: 27px;
+  font-weight: 900;
+  margin-top: 25px;
 }
 
 @keyframes appear {
-  from {opacity:0; transform:translateY(25px);}
-  to {opacity:1; transform:translateY(0);}
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 </style>
 </head>
@@ -190,159 +114,47 @@ footer {
 <body>
 
 <section id="intro" class="screen">
-  <div class="intro-box">
+  <div class="box">
     <div class="skull">💀</div>
 
-    <h1>
-      أنا أحمد فايز ابن الشرموطة الحرامي
-    </h1>
+    <h1>أنا أحمد فايز ابن الشرموطة</h1>
 
-    <p>أهلاً بيك في عالم الهبد والضحك 😂</p>
+    <p>مستعد للمفاجأة يا أسطورة؟ 😂</p>
 
-    <button class="enter-btn" onclick="enterSite()">
+    <button onclick="enterSite()">
       ادخل يا أسطورة 🔥
     </button>
   </div>
 </section>
 
-<section id="home">
-  <div class="container">
+<section id="result" class="screen">
+  <div class="box">
 
-    <header>
-      <h1>💀 قاموس الهبد</h1>
-      <p>موسوعة الردود والشتائم الكوميدية</p>
-    </header>
+    <h1>المفاجأة وصلت 😂</h1>
 
-    <input
-      class="search"
-      id="search"
-      placeholder="🔎 ابحث عن رد..."
-      oninput="render()"
+    <img
+      class="photo"
+      src="Ahmed.jbg"
+      alt="صورة أحمد"
     >
 
-    <button class="random" onclick="randomReply()">
-      🎲 طلعلي رد عشوائي
-    </button>
-
-    <div class="categories">
-      <button class="category active" onclick="setCategory('all',this)">الكل</button>
-      <button class="category" onclick="setCategory('funny',this)">😂 مضحك</button>
-      <button class="category" onclick="setCategory('roast',this)">🔥 تريقة</button>
-      <button class="category" onclick="setCategory('reply',this)">💬 ردود</button>
+    <div class="caption">
+      أنا أحمد فايز ابن الشرموطة 💀
     </div>
 
-    <div id="results"></div>
-
-    <footer>
-      قاموس الهبد © 2026
-      <br>
-      الضحك مجاني 😂
-    </footer>
+    <p>أحمد فايز وصل يا جماعة 😂🔥</p>
 
   </div>
 </section>
 
 <script>
-const replies = [
-  {text:"يا عبقري زمانك، الزمن نفسه مش فاهمك 😂",type:"funny"},
-  {text:"إنت محتاج تحديث للنظام يا أسطورة 💀",type:"roast"},
-  {text:"الكلام خلص ولا لسه بنجرب المايك؟ 😂",type:"reply"},
-  {text:"إنت حالة خاصة محتاجة دراسة مستقلة 🤣",type:"funny"},
-  {text:"الثقة عندك أعلى من الإمكانيات بكتير 💀",type:"roast"},
-  {text:"شكراً على رأيك، هنحطه في الأرشيف 😂",type:"reply"},
-  {text:"إنت مشروع عبقرية بس لسه تحت الإنشاء 🤣",type:"funny"}
-];
-
-let currentCategory = "all";
-
 function enterSite() {
-  document.getElementById("intro").style.display="none";
-  document.getElementById("home").style.display="block";
-  render();
+  document.getElementById("intro").style.display = "none";
+
+  document.getElementById("result").style.display = "flex";
+
+  window.scrollTo(0, 0);
 }
-
-function setCategory(type,btn) {
-  currentCategory=type;
-
-  document.querySelectorAll(".category").forEach(b=>{
-    b.classList.remove("active");
-  });
-
-  btn.classList.add("active");
-  render();
-}
-
-function render() {
-  const search=document.getElementById("search").value.trim();
-  const results=document.getElementById("results");
-
-  const filtered=replies.filter(item=>{
-    return (currentCategory==="all" || item.type===currentCategory)
-      && item.text.includes(search);
-  });
-
-  results.innerHTML="";
-
-  if(filtered.length===0) {
-    results.innerHTML="<p style='text-align:center;color:#999'>مفيش نتائج 😂</p>";
-    return;
-  }
-
-  filtered.forEach(item=>{
-    const card=document.createElement("div");
-    card.className="card";
-
-    const p=document.createElement("p");
-    p.textContent=item.text;
-
-    const btn=document.createElement("button");
-    btn.className="copy";
-    btn.textContent="📋 نسخ الرد";
-
-    btn.onclick=()=>{
-      navigator.clipboard.writeText(item.text)
-        .then(()=>btn.textContent="تم النسخ ✓")
-        .catch(()=>btn.textContent="تعذر النسخ");
-    };
-
-    card.append(p,btn);
-    results.appendChild(card);
-  });
-}
-
-function randomReply() {
-  const item=replies[Math.floor(Math.random()*replies.length)];
-  document.getElementById("search").value="";
-  currentCategory="all";
-
-  document.querySelectorAll(".category").forEach(b=>{
-    b.classList.remove("active");
-  });
-
-  document.querySelector(".category").classList.add("active");
-
-  const results=document.getElementById("results");
-  results.innerHTML="";
-
-  const card=document.createElement("div");
-  card.className="card";
-
-  const p=document.createElement("p");
-  p.textContent=item.text;
-
-  const btn=document.createElement("button");
-  btn.className="copy";
-  btn.textContent="📋 نسخ الرد";
-  btn.onclick=()=>{
-    navigator.clipboard.writeText(item.text);
-    btn.textContent="تم النسخ ✓";
-  };
-
-  card.append(p,btn);
-  results.appendChild(card);
-}
-
-render();
 </script>
 
 </body>
